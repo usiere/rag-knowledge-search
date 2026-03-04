@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Urbanization and Maternal Health Outcomes in Sub-Saharan Africa",
+    "content": "Rapid urbanization across Sub-Saharan Africa has created a dual burden for maternal health systems. While urban areas generally offer better access to skilled birth attendants and emergency obstetric care, the growth of informal settlements has introduced new challenges. Women living in urban slums often face worse maternal outcomes than their rural counterparts, despite physical proximity to health facilities. Barriers include cost of care, overcrowded facilities, poor sanitation, and limited social support networks. Studies in Nairobi's informal settlements have shown maternal mortality ratios comparable to or exceeding national rural averages. The concentration of poverty in urban areas, combined with weak urban health planning, means that urbanization without adequate health infrastructure investment may worsen rather than improve maternal health outcomes. Policy responses must address both the supply-side constraints of urban health systems and the demand-side barriers faced by the urban poor.",
+    "source": "Journal of Urban Health",
+    "year": "2023",
+    "authors": "Kimani, J., Mberu, B., Akinyemi, J."
+  },
+  {
+    "title": "Digital Health Interventions for Community Health Workers in Low-Resource Settings",
+    "content": "Community health workers (CHWs) are the backbone of primary healthcare delivery in low- and middle-income countries. Digital health interventions, including mobile health (mHealth) applications, have shown promise in enhancing CHW performance. A systematic review of 47 studies found that digital tools improved data quality, timeliness of reporting, and adherence to clinical protocols. Key success factors included simple user interfaces, offline functionality, integration with existing health information systems such as DHIS2, and ongoing technical support. However, challenges persist: inconsistent mobile network coverage, device maintenance costs, and the need for continuous training. The most effective interventions were those designed with end-user input and integrated into existing workflows rather than introduced as standalone tools. Sustainability requires institutional commitment, government ownership, and integration with national health information architectures.",
+    "source": "The Lancet Digital Health",
+    "year": "2023",
+    "authors": "Agarwal, S., Perry, H., Long, L., Labrique, A."
+  },
+  {
+    "title": "Machine Learning Applications in Public Health Surveillance",
+    "content": "Machine learning is increasingly being applied to public health surveillance systems to improve disease detection, outbreak prediction, and resource allocation. Natural language processing techniques have been used to extract disease signals from unstructured clinical notes, social media posts, and news reports. Supervised learning models have demonstrated improved accuracy in predicting disease outbreaks compared to traditional statistical methods, particularly for vector-borne diseases like malaria and dengue. However, the deployment of ML models in public health settings faces unique challenges: data quality varies significantly across health systems, model interpretability is crucial for clinician trust, and ethical concerns around algorithmic bias must be addressed. Federated learning approaches offer a promising solution for training models across multiple health facilities without centralizing sensitive patient data. The integration of ML into routine surveillance requires investment in data infrastructure, workforce capacity building, and regulatory frameworks that balance innovation with patient privacy.",
+    "source": "Nature Medicine",
+    "year": "2024",
+    "authors": "Rajpurkar, P., Chen, E., Banerjee, O., Topol, E."
+  },
+  {
+    "title": "The Role of Data Pipelines in Health System Strengthening",
+    "content": "Robust data pipelines are essential for transforming raw health data into actionable insights for policymakers and program managers. In many low- and middle-income countries, health data flows through fragmented systems, resulting in delays, inconsistencies, and gaps that undermine evidence-based decision-making. Modern data pipeline architectures that incorporate automated extraction, transformation, and loading (ETL) processes can significantly improve data timeliness and quality. Key architectural decisions include choosing between batch and streaming processing, handling schema evolution, and ensuring data lineage tracking. Countries that have invested in interoperable data pipelines, often built on open standards like FHIR and OpenHIE, have demonstrated improvements in immunization coverage tracking, disease surveillance, and supply chain management. The shift from periodic manual reporting to continuous automated data flows represents a fundamental change in how health systems generate and use evidence.",
+    "source": "BMJ Global Health",
+    "year": "2023",
+    "authors": "Mutale, W., Chintu, N., Amoroso, C., Fraser, H."
+  },
+  {
+    "title": "Vector Database Performance in Biomedical Literature Search",
+    "content": "The explosion of biomedical literature presents significant challenges for researchers seeking to stay current with relevant publications. Traditional keyword-based search systems fail to capture semantic relationships between concepts, leading to missed relevant articles and excessive irrelevant results. Vector databases powered by dense retrieval models offer a promising alternative. Benchmarking studies comparing ChromaDB, Pinecone, Weaviate, and Milvus across biomedical corpora found that all vector databases significantly outperformed BM25 baselines on semantic similarity tasks. ChromaDB offered the best balance of ease of deployment and query performance for collections under 1 million documents, while Milvus scaled better for larger corpora. Hybrid approaches combining sparse and dense retrieval achieved the highest recall across all dataset sizes. The choice of embedding model had a larger impact on search quality than the choice of vector database, with domain-specific biomedical embeddings outperforming general-purpose models by 15-20% on precision metrics.",
+    "source": "Journal of Biomedical Informatics",
+    "year": "2024",
+    "authors": "Wang, L., Chen, S., Zhang, Y."
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Evidence Synthesis in Global Health",
+    "content": "Evidence synthesis in global health requires researchers to identify, evaluate, and integrate findings across thousands of studies spanning diverse contexts and methodologies. Retrieval-Augmented Generation (RAG) systems offer a transformative approach to this challenge by combining the precision of information retrieval with the reasoning capabilities of large language models. A pilot study implementing RAG for systematic review screening reduced the time required to identify relevant studies by 60% while maintaining sensitivity above 95%. The system architecture involved three stages: document ingestion with metadata-enriched chunking, hybrid retrieval combining dense embeddings with sparse keyword matching, and answer generation with explicit source attribution. Critical design decisions included chunk size optimization (512 tokens with 50-token overlap performed best), retrieval depth calibration, and prompt engineering for factual grounding. Challenges included hallucination mitigation, handling contradictory evidence, and ensuring that the system augmented rather than replaced expert judgment.",
+    "source": "International Journal of Epidemiology",
+    "year": "2024",
+    "authors": "Osei-Atweneboana, M., Johnson, K., Mensah, G."
+  },
+  {
+    "title": "Remote Patient Monitoring in African Healthcare Systems",
+    "content": "Remote patient monitoring (RPM) technologies are gaining traction in African healthcare systems, driven by increasing smartphone penetration and mobile network expansion. RPM systems enable continuous collection of patient vital signs and symptoms outside traditional clinical settings, facilitating early intervention and reducing hospital readmissions. Successful implementations in Kenya, Nigeria, and South Africa have demonstrated the feasibility of RPM for managing chronic conditions including hypertension, diabetes, and HIV. Key technical considerations include data compression for low-bandwidth environments, battery-efficient sensor protocols, and integration with electronic medical record systems. The economic case for RPM is compelling: studies in Kenya showed a 40% reduction in emergency department visits among monitored patients, with per-patient costs 60% lower than facility-based follow-up. However, scaling RPM requires addressing regulatory gaps, establishing reimbursement mechanisms, and building patient digital literacy.",
+    "source": "African Journal of Health Sciences",
+    "year": "2023",
+    "authors": "Njoroge, M., Ogutu, B., Kariuki, S."
+  },
+  {
+    "title": "Knowledge Management Systems in Research Organizations",
+    "content": "Research organizations face unique knowledge management challenges: high staff turnover, project-based work structures, and the need to preserve institutional memory across multi-year programs. Traditional document management systems fail to capture tacit knowledge embedded in research processes and decision-making. Modern knowledge management platforms that incorporate semantic search, automated tagging, and AI-powered recommendation engines can significantly improve knowledge accessibility and reuse. A case study of three African research institutions found that implementing AI-enhanced knowledge management systems reduced time spent searching for information by 45% and increased cross-departmental collaboration by 30%. Critical success factors included leadership buy-in, integration with existing workflows, and iterative design processes that incorporated researcher feedback. The most effective systems treated knowledge management not as a technology project but as a cultural change initiative supported by appropriate tools.",
+    "source": "Journal of Knowledge Management",
+    "year": "2024",
+    "authors": "Adera, E., Waema, T., Etta, F."
+  }
+]
